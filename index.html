@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tract électoral - Candidat</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdfdfd;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    nav {
+      background-color: #0066cc;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav button {
+      background-color: #ffcc00;
+      color: #006600;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    nav button:hover { background-color: #e6b800; }
+    .flyer {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+      border: 3px solid #4CAF50;
+      border-radius: 15px;
+      background: #ffffff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .flyer h1 { color: #4CAF50; }
+    .slogan {
+      font-size: 20px;
+      font-weight: bold;
+      color: #ffcc00;
+      margin: 10px 0;
+    }
+    .photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin: 15px 0;
+      object-fit: cover;
+      border: 3px solid #4CAF50;
+    }
+    ul { text-align: left; margin: 20px auto; max-width: 500px; }
+    ul li { margin-bottom: 8px; }
+    .footer { margin-top: 20px; font-size: 14px; color: #555; }
+    .contact { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <!-- Menu de navigation -->
+  <nav>
+    <button onclick="window.location.href='index.html'">🏠 Accueil</button>
+    <button onclick="window.location.href='curriculum.html'">📄 Curriculum du Candidat</button>
+    <button onclick="window.location.href='contact.html'">📬 Contact</button>
+  </nav>
+
+  <div class="flyer">
+    <img src="b55de866-2001-4dfa-97bb-8f261b9801cc.png" alt="législatives" class="photo">
+
+    <video src="videoplayback.mp4" controls width="640" height="360">
+      Votre navigateur ne supporte pas la balise vidéo.
+    </video>
+
+    <audio id="musique" src="DAAN JUNIOR ( toi et moi )-yt.savetube.me.mp3"></audio>
+    <button id="boutonMusique">▶️ Écouter la musique</button>
+
+    <script>
+      const audio = document.getElementById('musique');
+      const bouton = document.getElementById('boutonMusique');
+      bouton.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          bouton.textContent = '⏹️ Arrêter la musique';
+        } else {
+          audio.pause();
+          bouton.textContent = '▶️ Écouter la musique';
+        }
+      });
+    </script>
+
+    <h1>NZENG EYEGHE Jean Crépin (Juste)</h1>
+    <p><strong>Candidat UPR aux élections législatives</strong><br>
+    Circonscription du 5e Arrondissement – 2e Siège</p>
+
+    <p class="slogan">« Ensemble, faisons grandir notre Arrondissement »</p>
+
+    <h2>Pourquoi voter pour moi ?</h2>
+    <ul>
+      <li>Je suis l’un de vous, je connais vos réalités.</li>
+      <li>Je défendrai vos intérêts à l’Assemblée nationale.</li>
+      <li>Je crois à un avenir meilleur pour nos enfants.</li>
+    </ul>
+
+    <h2>Mon programme est axé sur 4 priorités</h2>
+    <ul>
+      <li>Améliorer l’accès à l’éducation et soutenir nos écoles.</li>
+      <li>Promouvoir la santé pour tous avec des centres mieux équipés.</li>
+      <li>Développer les infrastructures (routes, eau, électricité).</li>
+      <li>Soutenir les jeunes et les femmes avec des opportunités d’emploi et de formation.</li>
+    </ul>
+
+    <h3>🗳️ Le 27 septembre 2025 : Votez NZENG EYEGHE J. Crépin (Juste) !</h3>
+    <p><em>Votre voix, c’est votre avenir !</em></p>
+
+    <div class="contact">
+      📞 WhatsApp : 066261495 <br>
+      🌐 Facebook : Comité de campagne NZENG EYEGHE Jean Crépin (Juste)
+    </div>
+
+    <p class="footer">&copy; 2025 - Comité de campagne NZENG EYEGHE Jean Crépin</p>
+  </div>
+</body>
+</html>
